@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="360" viewBox="0 0 600 360" role="img" aria-labelledby="t d">
+<title id="t">Todo App Test Suite</title>
+<desc id="d">Checkboxes tick one after another: UI tests, API tests, CI. Three browsers.</desc>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.tick{stroke-dasharray:1;animation:tick 6s ease-out infinite both}
+@keyframes tick{0%,6%{stroke-dashoffset:1}18%,90%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+.chip{animation:chip 6s ease-in-out infinite both}@keyframes chip{0%,100%{opacity:.45}25%,80%{opacity:1}}
+.k1{animation-delay:.7s}.k2{animation-delay:1.4s}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1F5BFF"/><stop offset="1" stop-color="#4DA3FF"/></linearGradient></defs>
+<rect width="600" height="360" rx="26" fill="url(#g)"/>
+<rect x="40" y="36" width="38" height="38" rx="10" fill="#fff" fill-opacity=".16" stroke="#fff" stroke-width="3"/><path class="tick k0" pathLength="1" d="M49 56l8 8 14-17" fill="none" stroke="#7CF2A8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><text x="98" y="64" font-size="26" font-weight="600" fill="#fff" >UI tests</text><rect x="40" y="92" width="38" height="38" rx="10" fill="#fff" fill-opacity=".16" stroke="#fff" stroke-width="3"/><path class="tick k1" pathLength="1" d="M49 112l8 8 14-17" fill="none" stroke="#7CF2A8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><text x="98" y="120" font-size="26" font-weight="600" fill="#fff" >API tests</text><rect x="40" y="148" width="38" height="38" rx="10" fill="#fff" fill-opacity=".16" stroke="#fff" stroke-width="3"/><path class="tick k2" pathLength="1" d="M49 168l8 8 14-17" fill="none" stroke="#7CF2A8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><text x="98" y="176" font-size="26" font-weight="600" fill="#fff" >CI on push</text><g class="chip k0"><rect x="400" y="36" width="160" height="38" rx="19" fill="#fff" fill-opacity=".18"/><text x="480" y="62" font-size="20" font-weight="600" fill="#fff" text-anchor="middle">Chromium</text></g><g class="chip k1"><rect x="400" y="92" width="160" height="38" rx="19" fill="#fff" fill-opacity=".18"/><text x="480" y="118" font-size="20" font-weight="600" fill="#fff" text-anchor="middle">Firefox</text></g><g class="chip k2"><rect x="400" y="148" width="160" height="38" rx="19" fill="#fff" fill-opacity=".18"/><text x="480" y="174" font-size="20" font-weight="600" fill="#fff" text-anchor="middle">WebKit</text></g>
+<path d="M0 214H600V334a26 26 0 0 1-26 26H26a26 26 0 0 1-26-26Z" fill="#06143F" fill-opacity=".62"/>
+<text x="32" y="262" font-size="38" font-weight="800" fill="#fff" >Todo App Test Suite</text>
+<text x="32" y="298" font-size="24" font-weight="400" fill="#DCEBFF" >UI and API tests that run in CI</text>
+<text x="32" y="336" font-size="20" font-weight="600" fill="#7CC4FF" class="mono">Playwright · pytest · FastAPI</text>
+</svg>

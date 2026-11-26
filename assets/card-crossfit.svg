@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="360" viewBox="0 0 600 360" role="img" aria-labelledby="t d">
+<title id="t">Crossfit Records</title>
+<desc id="d">A progress chart draws itself and ends with a gold star for a new personal record.</desc>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.draw{stroke-dasharray:1;animation:draw 7s ease-in-out infinite both}
+@keyframes draw{0%{stroke-dashoffset:1}45%,92%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+.dots{animation:fade 7s ease-in-out infinite both}@keyframes fade{0%,20%{opacity:0}45%,92%{opacity:1}100%{opacity:0}}
+.pr{transform-origin:540px 52px;animation:pop 7s ease-out infinite both}
+@keyframes pop{0%,43%{opacity:0;transform:scale(.3)}50%{opacity:1;transform:scale(1.25)}56%,92%{opacity:1;transform:scale(1)}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#123A9E"/><stop offset="1" stop-color="#2F7BFF"/></linearGradient></defs>
+<rect width="600" height="360" rx="26" fill="url(#g)"/>
+<path d="M40 60H560" stroke="#fff" stroke-opacity=".14" stroke-width="2"/><path d="M40 105H560" stroke="#fff" stroke-opacity=".14" stroke-width="2"/><path d="M40 150H560" stroke="#fff" stroke-opacity=".14" stroke-width="2"/><path d="M40 190H560" stroke="#fff" stroke-opacity=".14" stroke-width="2"/><path class="draw" pathLength="1" d="M60 172 L140 150 L220 158 L300 118 L380 128 L460 76 L540 52" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="dots"><circle cx="60" cy="172" r="6" fill="#fff"/><circle cx="140" cy="150" r="6" fill="#fff"/><circle cx="220" cy="158" r="6" fill="#fff"/><circle cx="300" cy="118" r="6" fill="#fff"/><circle cx="380" cy="128" r="6" fill="#fff"/><circle cx="460" cy="76" r="6" fill="#fff"/></g>
+<g class="pr"><path d="M540 30l6.5 14 15 1.8-11 10.4 3 15-13.500-7.6-13.500 7.6 3-15-11-10.4 15-1.8z" fill="#FFD166"/></g>
+<g class="pr"><text x="500" y="42" font-size="22" font-weight="800" fill="#FFD166" text-anchor="end">New PR!</text></g>
+<path d="M0 214H600V334a26 26 0 0 1-26 26H26a26 26 0 0 1-26-26Z" fill="#06143F" fill-opacity=".62"/>
+<text x="32" y="262" font-size="38" font-weight="800" fill="#fff" >Crossfit Records</text>
+<text x="32" y="298" font-size="24" font-weight="400" fill="#DCEBFF" >Records, progress charts, leaderboard</text>
+<text x="32" y="336" font-size="20" font-weight="600" fill="#7CC4FF" class="mono">FastAPI · PostgreSQL · Docker</text>
+</svg>

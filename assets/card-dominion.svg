@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="360" viewBox="0 0 600 360" role="img" aria-labelledby="t d">
+<title id="t">Dominion</title>
+<desc id="d">Three playing cards fan out. A random buyer plays against a greedy buyer.</desc>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.c{transform-origin:200px 250px;animation:6s ease-in-out infinite}
+.c0{animation-name:a}.c2{animation-name:b}
+@keyframes a{0%,100%{transform:rotate(-4deg)}35%,70%{transform:rotate(-22deg)}}
+@keyframes b{0%,100%{transform:rotate(4deg)}35%,70%{transform:rotate(22deg)}}
+.p{animation:turn 4s ease-in-out infinite}.p1{animation-delay:-2s}@keyframes turn{0%,100%{opacity:.5}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0F3399"/><stop offset="1" stop-color="#3A78F5"/></linearGradient></defs>
+<rect width="600" height="360" rx="26" fill="url(#g)"/>
+<g class="c c0" transform="rotate(-22 200 250)"><rect x="152" y="36" width="96" height="138" rx="14" fill="#fff"/><rect x="162" y="46" width="76" height="118" rx="9" fill="#C9895B"/><circle cx="200" cy="84" r="22" fill="#fff" fill-opacity=".85"/><text x="200" y="94" font-size="28" font-weight="800" fill="#0A1F5C" text-anchor="middle">1</text></g><g class="c c1" transform="rotate(0 200 250)"><rect x="152" y="36" width="96" height="138" rx="14" fill="#fff"/><rect x="162" y="46" width="76" height="118" rx="9" fill="#4DBB7B"/><circle cx="200" cy="84" r="22" fill="#fff" fill-opacity=".85"/><text x="200" y="94" font-size="28" font-weight="800" fill="#0A1F5C" text-anchor="middle">6</text></g><g class="c c2" transform="rotate(22 200 250)"><rect x="152" y="36" width="96" height="138" rx="14" fill="#fff"/><rect x="162" y="46" width="76" height="118" rx="9" fill="#FFD166"/><circle cx="200" cy="84" r="22" fill="#fff" fill-opacity=".85"/><text x="200" y="94" font-size="28" font-weight="800" fill="#0A1F5C" text-anchor="middle">3</text></g><g class="p p0"><rect x="356" y="56" width="208" height="46" rx="23" fill="#fff" fill-opacity=".18" stroke="#fff" stroke-width="2"/><text x="460" y="87" font-size="22" font-weight="700" fill="#fff" text-anchor="middle">random buyer</text></g><g class="p p1"><rect x="356" y="122" width="208" height="46" rx="23" fill="#fff" fill-opacity=".18" stroke="#fff" stroke-width="2"/><text x="460" y="153" font-size="22" font-weight="700" fill="#fff" text-anchor="middle">greedy buyer</text></g><text x="460" y="116" font-size="18" font-weight="800" fill="#7CC4FF" text-anchor="middle">vs</text>
+<path d="M0 214H600V334a26 26 0 0 1-26 26H26a26 26 0 0 1-26-26Z" fill="#06143F" fill-opacity=".62"/>
+<text x="32" y="262" font-size="38" font-weight="800" fill="#fff" >Dominion</text>
+<text x="32" y="298" font-size="24" font-weight="400" fill="#DCEBFF" >Card game: two strategies, 100 games</text>
+<text x="32" y="336" font-size="20" font-weight="600" fill="#7CC4FF" class="mono">Python · OOP · unittest</text>
+</svg>
