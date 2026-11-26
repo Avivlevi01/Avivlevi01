@@ -9,8 +9,8 @@
 </p>
 
 <p align="center">
-I'm a junior full-stack developer and a Computer Science graduate with a background in 24/7 critical systems.<br>
-I like building web apps, proving they work with automated tests, and learning whatever comes next.
+I build web apps, then put automation around them: tests, scripts and LLM-powered agents.<br>
+I'm a junior full-stack developer, a CS graduate and an IDF tech unit veteran with hands-on IT and NOC experience.
 </p>
 
 <h2>🏔️ Projects</h2>
@@ -23,6 +23,10 @@ I like building web apps, proving they work with automated tests, and learning w
 </p>
 
 <p align="center">
+  <a href="https://github.com/Avivlevi01/Avivlevi01.github.io#readme"><img src="./assets/card-agents.svg" width="100%" alt="Automation: a site that updates itself, where a nightly AI agent updates my portfolio site and resume"></a>
+</p>
+
+<p align="center">
   <sub>Live CI status:</sub><br>
   <a href="https://github.com/Avivlevi01/TODO_QA_playwright/actions"><img src="https://github.com/Avivlevi01/TODO_QA_playwright/actions/workflows/tests.yml/badge.svg" alt="Todo App tests status"></a>
   <a href="https://github.com/Avivlevi01/crossfit-records/actions"><img src="https://github.com/Avivlevi01/crossfit-records/actions/workflows/ci.yml/badge.svg?branch=main" alt="Crossfit Records CI status"></a>
@@ -31,7 +35,7 @@ I like building web apps, proving they work with automated tests, and learning w
 <h2>🎒 Tech stack</h2>
 
 <p align="center">
-  <img src="./assets/stack.svg" width="100%" alt="Tech stack: Python, JavaScript, TypeScript, Java, C#, C++, C, FastAPI, PostgreSQL, Playwright, pytest, GitHub Actions, Docker">
+  <img src="./assets/stack.svg" width="100%" alt="Tech stack: Python, JavaScript, TypeScript, Java, C#, C++, C, FastAPI, PostgreSQL, Playwright, pytest, GitHub Actions, Docker, Python scripts, LLM agents, Claude Code">
 </p>
 
 <h2>🧗 The route</h2>
@@ -48,7 +52,7 @@ I like building web apps, proving they work with automated tests, and learning w
   <li><b>2024 – 2025</b> · Operational center dispatcher and training lead, Ministry of National Security</li>
   <li><b>2026</b> · Erasmus+ exchange semester, University of Innsbruck</li>
 </ul>
-<p><b>Stack:</b> Python, JavaScript, TypeScript, Java, C#, C++, C · FastAPI, REST APIs, PostgreSQL, Alembic · Playwright, pytest · Git, GitHub Actions, Docker, Linux, networking</p>
+<p><b>Stack:</b> Python, JavaScript, TypeScript, Java, C#, C++, C · FastAPI, REST APIs, PostgreSQL, Alembic · Playwright, pytest · Git, GitHub Actions, Docker, Linux, networking · Python scripts, LLM agents, Claude Code, scheduled runs</p>
 </details>
 
 <h2>📬 Let's talk</h2>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="t d">
+<title id="t">A site that updates itself</title>
+<desc id="d">Pipeline: code changes, a nightly AI agent, checks, and a live site.</desc>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.packet{animation:go 8s ease-in-out infinite}
+@keyframes go{0%,10%{transform:translateX(0)}25%,35%{transform:translateX(135px)}50%,60%{transform:translateX(270px)}75%,100%{transform:translateX(405px)}}
+.lit{opacity:0;animation:lit 8s ease-in-out infinite both}
+@keyframes lit{0%,15%{opacity:1}22%,97%{opacity:0}100%{opacity:1}}
+.n1{animation-delay:-6s}.n2{animation-delay:-4s}.n3{animation-delay:-2s}
+@media (prefers-reduced-motion:reduce){.packet{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06143F"/><stop offset="1" stop-color="#1445CC"/></linearGradient></defs>
+<rect width="1200" height="260" rx="26" fill="url(#g)"/>
+<text x="40" y="66" font-size="22" font-weight="800" fill="#FF8A4C" letter-spacing="3">AUTOMATION</text>
+<text x="40" y="128" font-size="46" font-weight="800" fill="#fff" >A site that updates itself</text>
+<text x="40" y="170" font-size="24" font-weight="400" fill="#DCEBFF" >A nightly AI agent updates my site and resume</text>
+<text x="40" y="218" font-size="21" font-weight="600" fill="#7CC4FF" class="mono">Claude Code · Python · GitHub Pages</text>
+<path d="M720 128H1125" stroke="#fff" stroke-opacity=".35" stroke-width="5" stroke-dasharray="4 12" stroke-linecap="round"/><circle class="packet" cx="720" cy="128" r="10" fill="#FF8A4C"/><circle cx="720" cy="128" r="44" fill="#0A1F5C" stroke="#4C74D6" stroke-width="3"/><circle class="lit n0" cx="720" cy="128" r="44" fill="#1F5BFF" stroke="#7CC4FF" stroke-width="5"/><g transform="translate(720 128)" fill="none" stroke="#fff" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"><path d="M-9-11L-20 0L-9 11M9-11L20 0L9 11M4-15L-4 15"/></g><text x="720" y="214" font-size="22" font-weight="700" fill="#fff" text-anchor="middle">Code</text><circle cx="855" cy="128" r="44" fill="#0A1F5C" stroke="#4C74D6" stroke-width="3"/><circle class="lit n1" cx="855" cy="128" r="44" fill="#1F5BFF" stroke="#7CC4FF" stroke-width="5"/><g transform="translate(855 128)" fill="none" stroke="#fff" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"><rect x="-17" y="-10" width="34" height="26" rx="7"/><path d="M0-10V-19M-24 0V8M24 0V8M-7 9H7"/><circle cx="-7" cy="1" r="2.5"/><circle cx="7" cy="1" r="2.5"/></g><text x="855" y="214" font-size="22" font-weight="700" fill="#fff" text-anchor="middle">Agent</text><circle cx="990" cy="128" r="44" fill="#0A1F5C" stroke="#4C74D6" stroke-width="3"/><circle class="lit n2" cx="990" cy="128" r="44" fill="#1F5BFF" stroke="#7CC4FF" stroke-width="5"/><g transform="translate(990 128)" fill="none" stroke="#fff" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"><path d="M0-20L17-13V1C17 11 10 17 0 21C-10 17-17 11-17 1V-13ZM-8 0L-2 6L9-6"/></g><text x="990" y="214" font-size="22" font-weight="700" fill="#fff" text-anchor="middle">Checks</text><circle cx="1125" cy="128" r="44" fill="#0A1F5C" stroke="#4C74D6" stroke-width="3"/><circle class="lit n3" cx="1125" cy="128" r="44" fill="#1F5BFF" stroke="#7CC4FF" stroke-width="5"/><g transform="translate(1125 128)" fill="none" stroke="#fff" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"><circle r="19"/><path d="M-19 0H19M0-19C-12-7-12 7 0 19C12 7 12-7 0-19"/></g><text x="1125" y="214" font-size="22" font-weight="700" fill="#fff" text-anchor="middle">Live</text>
+</svg>
