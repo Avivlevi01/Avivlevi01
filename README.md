@@ -18,7 +18,7 @@ I'm a junior full-stack developer, a final-year CS student and an IDF tech unit 
 <p align="center">
   <a href="https://github.com/Avivlevi01/TODO_QA_playwright"><img src="./assets/card-todo.svg" width="400" alt="Todo App Test Suite: Playwright and pytest UI and API tests running in CI"></a>
   <a href="https://github.com/Avivlevi01/crossfit-records"><img src="./assets/card-crossfit.svg" width="400" alt="Crossfit Records: personal records tracker built with FastAPI, PostgreSQL and Docker"></a>
-  <a href="https://github.com/Avivlevi01/Dominion"><img src="./assets/card-dominion.svg" width="400" alt="Dominion: Python card game comparing two strategies over 100 games"></a>
+  <a href="https://github.com/Avivlevi01/Dominion"><img src="./assets/card-dominion.svg" width="400" alt="Dominion: Python card game built with the Strategy pattern, 21 tests; the greedy strategy wins about 87% of 10,000 games"></a>
   <a href="https://github.com/Avivlevi01/pytorch-sign-language-classification"><img src="./assets/card-signs.svg" width="400" alt="Sign Language Classifier: CNN versus logistic regression on 36 classes"></a>
 </p>
 
