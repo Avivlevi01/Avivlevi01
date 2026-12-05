@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="t d">
 <title id="t">Aviv Levi, Full-Stack Developer</title>
-<desc id="d">A hiker climbs a snowy mountain to a flag. Open to junior developer roles. Final-year B.Sc. Computer Science, Tel Aviv area.</desc>
+<desc id="d">A hiker climbs a snowy mountain to a flag. Open to junior developer roles. B.Sc. Computer Science, Tel Aviv area.</desc>
 <style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 
 .climb{animation:climb 15s linear infinite}
@@ -58,5 +58,5 @@
 <text class="mono line l1" x="64" y="294" font-size="26" fill="#fff">&gt; I build web apps with Python</text>
 <text class="mono line l2" x="64" y="294" font-size="26" fill="#fff">&gt; I automate with scripts and AI agents</text>
 <text class="mono line l3" x="64" y="294" font-size="26" fill="#fff">&gt; I learn fast and keep climbing</text></g>
-<g class="rise d4"><text x="64" y="340" font-size="22" font-weight="400" fill="#DCEBFF" >Final-year B.Sc. CS  ·  Tel Aviv area</text></g>
+<g class="rise d4"><text x="64" y="340" font-size="22" font-weight="400" fill="#DCEBFF" >B.Sc. Computer Science  ·  Tel Aviv area</text></g>
 </svg>

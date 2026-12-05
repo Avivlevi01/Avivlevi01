@@ -10,7 +10,7 @@
 
 <p align="center">
 I build web apps, then put automation around them: tests, scripts and LLM-powered agents.<br>
-I'm a junior full-stack developer, a final-year CS student and an IDF tech unit veteran with hands-on IT and NOC experience.
+I'm a junior full-stack developer who has completed a B.Sc. in Computer Science, and an IDF tech unit veteran with hands-on IT and NOC experience.
 </p>
 
 <h2>🏔️ Projects</h2>
@@ -48,7 +48,7 @@ I'm a junior full-stack developer, a final-year CS student and an IDF tech unit 
 <summary><b>Text version</b></summary>
 <ul>
   <li><b>2019 – 2022</b> · Incident and network manager (NOC) and shift lead, IDF Intelligence Corps</li>
-  <li><b>2023 – 2026</b> · B.Sc. Computer Science, HIT (final year, average 85+)</li>
+  <li><b>2023 – 2026</b> · B.Sc. Computer Science, HIT (average 85+)</li>
   <li><b>2024 – 2025</b> · Operational center dispatcher and training lead, Ministry of National Security</li>
   <li><b>2026</b> · Erasmus+ exchange semester, University of Innsbruck</li>
 </ul>
